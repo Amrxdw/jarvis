@@ -1,0 +1,31 @@
+# Don't forget to download Python first(We are running this program with Python): https://www.python.org/downloads/
+
+# If you have some errors with libraries that's probably because you forgot to install these ones
+# Just copy the text below and paste on the cmd to fix those errors.
+
+# Also you have to paste the API keys on the UI to run the program.
+
+# serpapi: https://serpapi.com/dashboard
+# openrouter: https://openrouter.ai/settings/keys
+
+#by the way, you have to download vosk and change the model_path on speech_to_text.py with your own path.
+# download vosk here: https://alphacephei.com/vosk/models
+
+#If you want to change the narrator voice you need to put this command on cmd 'edge-tts --list-voices'
+
+#You can obtain the serpiapi and open router API keys for free from there websites and you just have to paste them
+in the UI after you obtain them
+
+pip install sounddevice
+pip install soundfile
+pip install vosk
+pip install edge-tts
+pip install google-search-results
+pip install Pillow
+pip install requests
+pip install pyautogui
+pip install serpapi
+
+serpiapi: 1052e2c0c9b467dbd17e8589334711f16f9cb8040c3c849c9520a93d3d7344d2
+open router: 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
+
